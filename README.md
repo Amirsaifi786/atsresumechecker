@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # ResumeSignal · ATS compatibility checker
 
 A browser-only React app for checking common resume parsing and readability signals. It supports PDF and DOCX, optional job description comparison, prioritized suggestions, dark mode, and a downloadable PDF report. Resume contents stay in the browser; no server or paid API is used.
@@ -55,6 +55,6 @@ src/
 ## Privacy
 
 The app does not include a backend, analytics, or API upload. Selected files are read with browser APIs and are not sent anywhere. Fonts are loaded from Google Fonts; use local fonts if the app must make no external requests at all.
-=======
+
 # atsresumechecker
->>>>>>> 5c76cc510add88ffde3609e535bf06c9fbdc7b50
+
