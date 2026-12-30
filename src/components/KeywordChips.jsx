@@ -1,0 +1,3 @@
+export default function KeywordChips({ keywords }) {
+  return <div className="keyword-columns"><section><h3>Matched <span>{keywords.matched.length}</span></h3><div className="chips">{keywords.matched.length ? keywords.matched.map((x) => <span className="chip matched" key={x}>{x}</span>) : <p className="muted">No matches found yet.</p>}</div></section><section><h3>Missing <span>{keywords.missing.length}</span></h3><div className="chips">{keywords.missing.length ? keywords.missing.map((x) => <span className="chip missing" key={x}>{x}</span>) : <p className="muted">No missing terms detected.</p>}</div></section></div>;
+}
